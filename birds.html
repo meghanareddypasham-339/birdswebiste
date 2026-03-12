@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bird Types</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:linear-gradient(to right,#87ceeb,#e0f7ff);
+text-align:center;
+}
+
+header{
+background:#2c7a7b;
+color:white;
+padding:20px;
+font-size:30px;
+}
+
+nav{
+background:#1f5f61;
+padding:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-size:18px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ffd700;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+padding:40px;
+}
+
+.card{
+background:white;
+width:250px;
+border-radius:10px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+padding:15px;
+cursor:pointer;
+}
+
+.card img{
+width:100%;
+height:160px;
+border-radius:10px;
+}
+
+footer{
+background:#2c7a7b;
+color:white;
+padding:15px;
+margin-top:40px;
+}
+
+/* POPUP STYLE */
+
+.popup{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+justify-content:center;
+align-items:center;
+}
+
+.popup-content{
+background:white;
+width:400px;
+padding:20px;
+border-radius:10px;
+text-align:center;
+}
+
+.popup-content img{
+width:100%;
+height:200px;
+border-radius:10px;
+margin-top:10px;
+}
+
+.close-btn{
+background:#2c7a7b;
+color:white;
+border:none;
+padding:10px 15px;
+margin-top:15px;
+cursor:pointer;
+border-radius:5px;
+}
+
+</style>
+
+<script>
+
+function showPopup(title,img,desc){
+
+document.getElementById("popup").style.display="flex";
+
+document.getElementById("popupTitle").innerText=title;
+
+document.getElementById("popupImage").src=img;
+
+document.getElementById("popupText").innerText=desc;
+
+}
+
+function closePopup(){
+
+document.getElementById("popup").style.display="none";
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>Bird Types</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="birds.html">Bird Types</a>
+<a href="food.html">Food & Medication</a>
+<a href="migration.html">Bird Table</a>
+<a href="sanctuary.html">Sanctuaries</a>
+<a href="photography.html">Photography</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+<div class="card" onclick="showPopup('Sparrow','sparrows.jpg','Sparrows are small birds commonly found near houses and trees. They feed on seeds and grains and live in groups.')">
+<img src="https://tse1.mm.bing.net/th/id/OIP.L5qbVIctM01w0-jkaNc-3gHaE8?pid=Api&P=0&h=180">
+<h3>Sparrow</h3>
+</div>
+
+<div class="card" onclick="showPopup('Peacock','peacocks.jpg','Peacock is the national bird of India and is famous for its colorful feathers and beautiful dance.')">
+<img src="https://tse2.mm.bing.net/th/id/OIP.peX64uEr1WkfkD_UNdo6HgHaE8?pid=Api&P=0&h=180">
+<h3>Peacock</h3>
+</div>
+
+<div class="card" onclick="showPopup('Parrot','parrots.jpg','Parrots are intelligent birds known for their bright green feathers and ability to mimic human speech.')">
+<img src="https://i.pinimg.com/736x/94/b1/9a/94b19a26e338ec071fa0f21f2f6cf6a4.jpg">
+<h3>Parrot</h3>
+</div>
+
+<div class="card" onclick="showPopup('Eagle','eagles.jpg','Eagles are powerful birds of prey with strong wings and sharp eyesight.')">
+<img src="https://tse2.mm.bing.net/th/id/OIP.Izso9rDFXYlDrVxhMSpihgHaJQ?pid=Api&P=0&h=180">
+<h3>Eagle</h3>
+</div>
+
+<div class="card" onclick="showPopup('Penguin','penguins.jpg','Penguins are flightless birds that live in cold regions and are excellent swimmers.')">
+<img src="https://i.pinimg.com/originals/d9/b3/ae/d9b3ae779f3c1b95b2dbac89327924d1.jpg">
+<h3>Penguin</h3>
+</div>
+
+<div class="card" onclick="showPopup('Owl','owls.jpg','Owls are nocturnal birds that hunt at night and have excellent hearing.')">
+<img src="https://tse2.mm.bing.net/th/id/OIP.RrZeNcH6O5LXviQRT0wC2QHaFE?pid=Api&P=0&h=180">
+<h3>Owl</h3>
+</div>
+
+<div class="card" onclick="showPopup('Kingfisher','kingfishers.jpg','Kingfishers are colorful birds that catch fish by diving into water.')">
+<img src="https://tse1.mm.bing.net/th/id/OIP.yZUyrvlaMWJ_VFknOaR2vgHaFj?pid=Api&P=0&h=180">
+<h3>Kingfisher</h3>
+</div>
+
+<div class="card" onclick="showPopup('Flamingo','flamingos.jpg','Flamingos are tall birds with pink feathers that live near lakes and wetlands.')">
+<img src="https://animalbehaviorcorner.com/wp-content/uploads/2022/09/Flamingos1-1.jpg">
+<h3>Flamingo</h3>
+</div>
+
+</div>
+
+<!-- POPUP -->
+
+<div class="popup" id="popup">
+
+<div class="popup-content">
+
+<h2 id="popupTitle"></h2>
+
+<img id="popupImage">
+
+<p id="popupText"></p>
+
+<button class="close-btn" onclick="closePopup()">Close</button>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Birds World
+</footer>
+
+</body>
+</html>
+
